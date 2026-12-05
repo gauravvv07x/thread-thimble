@@ -7,6 +7,14 @@ export default defineConfig(() => ({
   server: {
     host: "::",
     port: 8080,
+    allowedHosts: [
+      "e2b.app",
+      "agent37.app",
+      "on.boat.dev",
+      ".e2b.app",
+      ".agent37.app",
+      ".on.boat.dev",
+    ],
   },
   plugins: [dyadComponentTagger(), react()],
   resolve: {

@@ -1,0 +1,57 @@
+{
+  "systemSetup": [
+    {
+      "name": "Install pnpm",
+      "command": "npm i -g pnpm"
+    }
+  ],
+  "templateName": "custom",
+  "projectDependencies": [
+    {
+      "name": "Install Dependencies",
+      "command": "pnpm install"
+    }
+  ],
+  "codeChecks": [
+    {
+      "name": "Lint",
+      "command": "pnpm lint"
+    },
+    {
+      "name": "Typecheck",
+      "command": "pnpm exec tsc -b --noEmit"
+    }
+  ],
+  "buildSteps": [
+    {
+      "name": "Build Project",
+      "command": "pnpm build"
+    }
+  ],
+  "runStep": [
+    {
+      "name": "Run Dev Server",
+      "command": "pnpm dev --port 4000 --host",
+      "port": "4000"
+    }
+  ],
+  "deploySteps": [
+    {
+      "name": "Deploy to Vercel",
+      "command": "npx vercel deploy --prod --yes"
+    }
+  ],
+  "cleanupFiles": [
+    "node_modules",
+    "dist",
+    "node_modules/.vite",
+    ".env"
+  ],
+  "packageManager": "pnpm",
+  "envPaths": [
+    {
+      "name": "default",
+      "path": ".env"
+    }
+  ]
+}
