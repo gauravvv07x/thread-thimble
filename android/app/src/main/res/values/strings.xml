@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Thread &amp; Thimble</string>
+    <string name="title_activity_main">Thread &amp; Thimble</string>
+    <string name="package_name">app.threadandthimble.atelier</string>
+    <string name="custom_url_scheme">app.threadandthimble.atelier</string>
+</resources>

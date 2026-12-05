@@ -3,6 +3,14 @@
     {
       "name": "Install pnpm",
       "command": "npm i -g pnpm"
+    },
+    {
+      "name": "Install JDK 17",
+      "command": "mkdir -p $HOME/tools && cd $HOME/tools && curl -sL -o jdk.tar.gz \"https://api.adoptium.net/v3/binary/latest/17/ga/linux/x64/jdk/hotspot/normal/eclipse\" && tar xzf jdk.tar.gz && rm jdk.tar.gz"
+    },
+    {
+      "name": "Install Android SDK",
+      "command": "mkdir -p $HOME/android-sdk/cmdline-tools && cd $HOME/android-sdk && curl -sL -o cmdline.zip \"https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip\" && python3 -c \"import zipfile;zipfile.ZipFile('cmdline.zip').extractall('cmdline-tools')\" && mv cmdline-tools/cmdline-tools cmdline-tools/latest && rm cmdline.zip && yes | $HOME/android-sdk/cmdline-tools/latest/bin/sdkmanager --sdk_root=$HOME/android-sdk --licenses && $HOME/android-sdk/cmdline-tools/latest/bin/sdkmanager --sdk_root=$HOME/android-sdk \"platform-tools\" \"platforms;android-34\" \"build-tools;34.0.0\""
     }
   ],
   "templateName": "custom",
@@ -26,6 +34,14 @@
     {
       "name": "Build Project",
       "command": "pnpm build"
+    },
+    {
+      "name": "Sync Android Assets",
+      "command": "pnpm exec cap sync android"
+    },
+    {
+      "name": "Build Android APK",
+      "command": "export JAVA_HOME=$HOME/tools/jdk-17.0.21.1+2 && export ANDROID_HOME=$HOME/android-sdk && export ANDROID_SDK_ROOT=$ANDROID_HOME && export PATH=$JAVA_HOME/bin:$PATH && cd android && ./gradlew assembleRelease"
     }
   ],
   "runStep": [
@@ -45,7 +61,12 @@
     "node_modules",
     "dist",
     "node_modules/.vite",
-    ".env"
+    ".env",
+    "android/.gradle",
+    "android/build",
+    "android/app/build",
+    "android/capacitor-cordova-android-plugins/build",
+    "apk"
   ],
   "packageManager": "pnpm",
   "envPaths": [
