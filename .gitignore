@@ -30,3 +30,9 @@ dist-ssr
 .last-run.json
 .dyad/
 .ideavo/project
+
+# Env
+.env
+
+# Build info
+*.tsbuildinfo
