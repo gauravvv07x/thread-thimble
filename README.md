@@ -6,26 +6,33 @@ Built with React 19 + TypeScript + Vite + Tailwind CSS + shadcn/ui, wrapped for 
 
 ## Download the APK
 
-**Direct download:** [thread-thimble-1.0.apk](https://github.com/gauravvv07x/thread-thimble/releases/download/v1.0/thread-thimble-1.0.apk)
+**Direct download:** [thread-thimble-1.1.apk](https://github.com/gauravvv07x/thread-thimble/releases/download/v1.1/thread-thimble-1.1.apk)
 
-Release page: https://github.com/gauravvv07x/thread-thimble/releases/tag/v1.0
+Release page: https://github.com/gauravvv07x/thread-thimble/releases/tag/v1.1
 
-A copy of the signed APK is also kept in this repository at [`apk/thread-thimble-1.0.apk`](apk/thread-thimble-1.0.apk).
+A copy of the signed APK is also kept in this repository at [`apk/thread-thimble-1.1.apk`](apk/thread-thimble-1.1.apk).
 
 | Detail | Value |
 | --- | --- |
-| Version | 1.0 |
+| Version | 1.1 |
 | Size | ~3.1 MB |
 | Package | `app.threadandthimble.atelier` |
 | Min SDK | 23 (Android 6.0) |
 | Target SDK | 34 (Android 14) |
 | Architecture | arm64-v8a, armeabi-v7a, x86, x86_64 (universal) |
 
+### What's new in v1.1
+
+- Fixes the Overview tab on Android: the dashboard grid no longer overflows the viewport, so the floating bottom navigation stays visible and correctly centred.
+- Prevents horizontal scrolling across every screen on small phones.
+- Adds missing spacing to the payment history rows.
+- Uses a notch/safe-area aware viewport so the app renders correctly on notched and gesture-nav devices.
+
 ## Installation
 
 ### Option 1 — install the APK on your phone
 
-1. Download `thread-thimble-1.0.apk` from the link above (on the phone itself, or download on the desktop and transfer it).
+1. Download `thread-thimble-1.1.apk` from the link above (on the phone itself, or download on the desktop and transfer it).
 2. Open the downloaded file. Android will ask you to allow installs from this source — tap **Settings → Allow**.
 3. Confirm **Install**.
 4. Launch **Thread & Thimble** from your app drawer.
@@ -35,7 +42,7 @@ If Play Protect warns about an unrecognised developer, choose **Install anyway**
 ### Option 2 — install with ADB
 
 ```bash
-adb install -r thread-thimble-1.0.apk
+adb install -r thread-thimble-1.1.apk
 ```
 
 ### Option 3 — build from source
