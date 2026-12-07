@@ -52,3 +52,8 @@ html,body{overflow-x:clip}
 .phone-prefix{display:flex;align-items:center;padding:0 9px 0 11px;font-size:12px;font-weight:700;color:#5d6b64;background:rgba(240,245,241,.7);border-right:1px solid #e2e8e1;white-space:nowrap}
 .phone-input input{flex:1;min-width:0;width:auto;height:100%!important;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important;padding:0 10px 0 11px!important;letter-spacing:.4px;font-variant-numeric:tabular-nums}
 .phone-input input::placeholder{letter-spacing:normal;color:#a8b2ac}
+.app-shell[data-theme="dark"] .phone-input{background:rgba(13,25,21,.65);border-color:rgba(211,230,216,.16)}
+.app-shell[data-theme="dark"] .phone-input:focus-within{border-color:#5bb592;box-shadow:0 0 0 3px rgba(91,181,146,.16)}
+.app-shell[data-theme="dark"] .phone-prefix{background:rgba(255,255,255,.05);border-right-color:rgba(211,230,216,.16);color:#a7c4b4}
+.app-shell[data-theme="dark"] .phone-input input{color:#edf5ef!important;background:transparent!important}
+.app-shell[data-theme="dark"] .phone-input input::placeholder{color:#7d9086}

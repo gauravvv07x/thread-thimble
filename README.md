@@ -6,20 +6,27 @@ Built with React 19 + TypeScript + Vite + Tailwind CSS + shadcn/ui, wrapped for 
 
 ## Download the APK
 
-**Direct download:** [thread-thimble-1.1.apk](https://github.com/gauravvv07x/thread-thimble/releases/download/v1.1/thread-thimble-1.1.apk)
+**Direct download:** [thread-thimble-1.2.apk](https://github.com/gauravvv07x/thread-thimble/releases/download/v1.2/thread-thimble-1.2.apk)
 
-Release page: https://github.com/gauravvv07x/thread-thimble/releases/tag/v1.1
+Release page: https://github.com/gauravvv07x/thread-thimble/releases/tag/v1.2
 
-A copy of the signed APK is also kept in this repository at [`apk/thread-thimble-1.1.apk`](apk/thread-thimble-1.1.apk).
+A copy of the signed APK is also kept in this repository at [`apk/thread-thimble-1.2.apk`](apk/thread-thimble-1.2.apk).
 
 | Detail | Value |
 | --- | --- |
-| Version | 1.1 |
+| Version | 1.2 |
 | Size | ~3.1 MB |
 | Package | `app.threadandthimble.atelier` |
 | Min SDK | 23 (Android 6.0) |
 | Target SDK | 34 (Android 14) |
 | Architecture | arm64-v8a, armeabi-v7a, x86, x86_64 (universal) |
+
+### What's new in v1.2
+
+- Customer mobile numbers now use a fixed `+91` prefix with automatic spacing (`98765 43210`).
+- Only 10-digit numbers are accepted; shorter input is rejected with a clear message.
+- Pasted numbers are normalised — `+91`, `91` and trunk-prefix `0` forms are all cleaned up.
+- Existing customers are displayed and edited with the same formatting; WhatsApp sharing always dials the full country code.
 
 ### What's new in v1.1
 
@@ -32,7 +39,7 @@ A copy of the signed APK is also kept in this repository at [`apk/thread-thimble
 
 ### Option 1 — install the APK on your phone
 
-1. Download `thread-thimble-1.1.apk` from the link above (on the phone itself, or download on the desktop and transfer it).
+1. Download `thread-thimble-1.2.apk` from the link above (on the phone itself, or download on the desktop and transfer it).
 2. Open the downloaded file. Android will ask you to allow installs from this source — tap **Settings → Allow**.
 3. Confirm **Install**.
 4. Launch **Thread & Thimble** from your app drawer.
@@ -42,7 +49,7 @@ If Play Protect warns about an unrecognised developer, choose **Install anyway**
 ### Option 2 — install with ADB
 
 ```bash
-adb install -r thread-thimble-1.1.apk
+adb install -r thread-thimble-1.2.apk
 ```
 
 ### Option 3 — build from source
